@@ -1,0 +1,10 @@
+# Guarantee LF line endings everywhere so shell scripts (#!/bin/bash) and
+# other text files stay valid inside the Linux task container, regardless of
+# the contributor's OS or git autocrlf setting.
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.log text eol=lf
+Dockerfile text eol=lf
